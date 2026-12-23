@@ -1,0 +1,1533 @@
+{
+  "project": "מה שנותר",
+  "version": "0.2-draft",
+  "language": "he",
+  "decades": [
+    1940,
+    1950,
+    1960,
+    1970,
+    1980,
+    1990,
+    2000,
+    2010,
+    2020
+  ],
+  "rules": {
+    "unknownIsNotAbsence": true,
+    "publicationYearIsNotEventYear": true,
+    "defaultPublish": false,
+    "historicalPlaybackButtons": false,
+    "revealOnExplicitPopupClose": true,
+    "revealOncePerSession": true,
+    "revealDoesNotChangeHistoricalState": true,
+    "requireApprovedEvidenceForReveal": true,
+    "unknownIsNotExtinction": true
+  },
+  "species": [
+    {
+      "id": "species_01",
+      "nameHe": "לבנון החולה",
+      "scientificName": "Mirogrex hulensis",
+      "habitat": "open_water",
+      "statusCandidate": "global_extinction",
+      "popupDraftHe": "דג אנדמי לחולה שתועד לאחרונה ב־1975. שנת ההכחדה המדויקת אינה ידועה.",
+      "dimensions": {
+        "bodyLengthCmDraft": "23",
+        "wingspanCmDraft": null,
+        "verification": "pending",
+        "note": "General species estimates or specimen measurements; not necessarily Hula population. Unio: specimen lengths; buffalo: nonlocal estimate."
+      },
+      "events": [
+        {
+          "year": 1975,
+          "type": "last_record",
+          "verification": "pending"
+        }
+      ],
+      "visual": {
+        "animation": "fish_swimming",
+        "zoom": "habitat",
+        "scaleMode": "world_space"
+      },
+      "sourcesToReview": [
+        "https://researcharchive.calacademy.org/research/ichthyology/catalog/fishcatmain.asp"
+      ],
+      "readiness": {
+        "science": "pending",
+        "illustration": "pending",
+        "animation": "pending",
+        "timeline": "pending"
+      },
+      "publish": false,
+      "interaction": {
+        "showPlaybackButton": false,
+        "onCloseCandidate": "fade_to_archive",
+        "eligibleDecadeCandidate": 1970,
+        "approved": false,
+        "oncePerSession": true,
+        "requiresExplicitClose": true,
+        "changesTimelinePresence": false,
+        "fallback": "normal_close",
+        "archiveMarkerClickable": true
+      },
+      "timeline": {
+        "defaultState": "unknown",
+        "approvedStates": {},
+        "derivePresenceFromEvents": false
+      }
+    },
+    {
+      "id": "species_02",
+      "nameHe": "שפירית אנדמית",
+      "scientificName": "Rhyothemis semihyalina syriaca",
+      "habitat": "reeds",
+      "statusCandidate": "presumed_subspecies_extinction",
+      "popupDraftHe": "תת־מין היסטורי של שפירית שהכחדתו הוערכה במחקר.",
+      "dimensions": {
+        "bodyLengthCmDraft": null,
+        "wingspanCmDraft": null,
+        "verification": "pending",
+        "note": "General species estimates or specimen measurements; not necessarily Hula population. Unio: specimen lengths; buffalo: nonlocal estimate."
+      },
+      "events": [
+        {
+          "year": 1975,
+          "type": "research",
+          "verification": "pending"
+        }
+      ],
+      "visual": {
+        "animation": "dragonfly",
+        "zoom": "habitat",
+        "scaleMode": "world_space"
+      },
+      "sourcesToReview": [
+        "https://natuurtijdschriften.nl/pub/591316/"
+      ],
+      "readiness": {
+        "science": "pending",
+        "illustration": "pending",
+        "animation": "pending",
+        "timeline": "pending"
+      },
+      "publish": false,
+      "interaction": {
+        "showPlaybackButton": false,
+        "onCloseCandidate": "none",
+        "eligibleDecadeCandidate": null,
+        "approved": false,
+        "oncePerSession": true,
+        "requiresExplicitClose": true,
+        "changesTimelinePresence": false,
+        "fallback": "normal_close",
+        "archiveMarkerClickable": true
+      },
+      "timeline": {
+        "defaultState": "unknown",
+        "approvedStates": {},
+        "derivePresenceFromEvents": false
+      },
+      "taxonomicRank": "subspecies"
+    },
+    {
+      "id": "species_03",
+      "nameHe": "שפירית החולה",
+      "scientificName": "Urothemis edwardsi hulae",
+      "habitat": "reeds",
+      "statusCandidate": "presumed_subspecies_extinction",
+      "popupDraftHe": "תת־מין שתואר מדעית לאחר השינויים בחולה ונחשב כנראה לנכחד.",
+      "dimensions": {
+        "bodyLengthCmDraft": null,
+        "wingspanCmDraft": null,
+        "verification": "pending",
+        "note": "General species estimates or specimen measurements; not necessarily Hula population. Unio: specimen lengths; buffalo: nonlocal estimate."
+      },
+      "events": [
+        {
+          "year": 1975,
+          "type": "research",
+          "verification": "pending"
+        }
+      ],
+      "visual": {
+        "animation": "dragonfly",
+        "zoom": "habitat",
+        "scaleMode": "world_space"
+      },
+      "sourcesToReview": [
+        "https://natuurtijdschriften.nl/pub/591316/"
+      ],
+      "readiness": {
+        "science": "pending",
+        "illustration": "pending",
+        "animation": "pending",
+        "timeline": "pending"
+      },
+      "publish": false,
+      "interaction": {
+        "showPlaybackButton": false,
+        "onCloseCandidate": "none",
+        "eligibleDecadeCandidate": null,
+        "approved": false,
+        "oncePerSession": true,
+        "requiresExplicitClose": true,
+        "changesTimelinePresence": false,
+        "fallback": "normal_close",
+        "archiveMarkerClickable": true
+      },
+      "timeline": {
+        "defaultState": "unknown",
+        "approvedStates": {},
+        "derivePresenceFromEvents": false
+      },
+      "taxonomicRank": "subspecies"
+    },
+    {
+      "id": "species_04",
+      "nameHe": "אמנון החולה",
+      "scientificName": "Tristramella intermedia",
+      "habitat": "open_water",
+      "statusCandidate": "taxonomic_dispute",
+      "popupDraftHe": "אוכלוסיית דגים היסטורית שזהותה הטקסונומית עדיין שנויה במחלוקת.",
+      "dimensions": {
+        "bodyLengthCmDraft": null,
+        "wingspanCmDraft": null,
+        "verification": "pending",
+        "note": "General species estimates or specimen measurements; not necessarily Hula population. Unio: specimen lengths; buffalo: nonlocal estimate."
+      },
+      "events": [],
+      "visual": {
+        "animation": "fish_swimming",
+        "zoom": "habitat",
+        "scaleMode": "world_space"
+      },
+      "sourcesToReview": [
+        "https://academy.ac.il/SystemFiles2015/Freshwaterfinal.pdf"
+      ],
+      "readiness": {
+        "science": "pending",
+        "illustration": "pending",
+        "animation": "pending",
+        "timeline": "pending"
+      },
+      "publish": false,
+      "interaction": {
+        "showPlaybackButton": false,
+        "onCloseCandidate": "none",
+        "eligibleDecadeCandidate": null,
+        "approved": false,
+        "oncePerSession": true,
+        "requiresExplicitClose": true,
+        "changesTimelinePresence": false,
+        "fallback": "normal_close",
+        "archiveMarkerClickable": true
+      },
+      "timeline": {
+        "defaultState": "unknown",
+        "approvedStates": {},
+        "derivePresenceFromEvents": false
+      }
+    },
+    {
+      "id": "species_05",
+      "nameHe": "בינון הגליל",
+      "scientificName": "Nun galilaeus",
+      "habitat": "bottom",
+      "statusCandidate": "historical",
+      "popupDraftHe": "דג מים מתוקים הקשור לתיעוד ההיסטורי של החולה.",
+      "dimensions": {
+        "bodyLengthCmDraft": null,
+        "wingspanCmDraft": null,
+        "verification": "pending",
+        "note": "General species estimates or specimen measurements; not necessarily Hula population. Unio: specimen lengths; buffalo: nonlocal estimate."
+      },
+      "events": [],
+      "visual": {
+        "animation": "bottom_fish",
+        "zoom": "habitat",
+        "scaleMode": "world_space"
+      },
+      "sourcesToReview": [
+        "https://researcharchive.calacademy.org/research/ichthyology/catalog/fishcatmain.asp"
+      ],
+      "readiness": {
+        "science": "pending",
+        "illustration": "pending",
+        "animation": "pending",
+        "timeline": "pending"
+      },
+      "publish": false,
+      "interaction": {
+        "showPlaybackButton": false,
+        "onCloseCandidate": "none",
+        "eligibleDecadeCandidate": null,
+        "approved": false,
+        "oncePerSession": true,
+        "requiresExplicitClose": true,
+        "changesTimelinePresence": false,
+        "fallback": "normal_close",
+        "archiveMarkerClickable": true
+      },
+      "timeline": {
+        "defaultState": "unknown",
+        "approvedStates": {},
+        "derivePresenceFromEvents": false
+      }
+    },
+    {
+      "id": "species_06",
+      "nameHe": "נברן המים",
+      "scientificName": "Arvicola amphibius",
+      "habitat": "banks",
+      "statusCandidate": "local_extinction",
+      "popupDraftHe": "נברן שחי בגדות לחות ואוכלוסייתו המקומית נעלמה.",
+      "dimensions": {
+        "bodyLengthCmDraft": "14–22",
+        "wingspanCmDraft": null,
+        "verification": "pending",
+        "note": "General species estimates or specimen measurements; not necessarily Hula population. Unio: specimen lengths; buffalo: nonlocal estimate."
+      },
+      "events": [
+        {
+          "year": 2024,
+          "type": "research",
+          "verification": "pending"
+        }
+      ],
+      "visual": {
+        "animation": "mammal_walk",
+        "zoom": "habitat",
+        "scaleMode": "world_space"
+      },
+      "sourcesToReview": [],
+      "readiness": {
+        "science": "pending",
+        "illustration": "pending",
+        "animation": "pending",
+        "timeline": "pending"
+      },
+      "publish": false,
+      "interaction": {
+        "showPlaybackButton": false,
+        "onCloseCandidate": "historical_fate_preview",
+        "eligibleDecadeCandidate": null,
+        "approved": false,
+        "oncePerSession": true,
+        "requiresExplicitClose": true,
+        "changesTimelinePresence": false,
+        "fallback": "normal_close",
+        "archiveMarkerClickable": true
+      },
+      "timeline": {
+        "defaultState": "unknown",
+        "approvedStates": {},
+        "derivePresenceFromEvents": false
+      }
+    },
+    {
+      "id": "species_07",
+      "nameHe": "חיפושית קנים",
+      "scientificName": "Donacia marginata",
+      "habitat": "reeds",
+      "statusCandidate": "presumed_local_loss",
+      "popupDraftHe": "חיפושית התלויה בצמחיית גדות; היעלמותה המקומית משוערת.",
+      "dimensions": {
+        "bodyLengthCmDraft": "0.8–1",
+        "wingspanCmDraft": null,
+        "verification": "pending",
+        "note": "General species estimates or specimen measurements; not necessarily Hula population. Unio: specimen lengths; buffalo: nonlocal estimate."
+      },
+      "events": [],
+      "visual": {
+        "animation": "beetle_crawl",
+        "zoom": "macro",
+        "scaleMode": "world_space"
+      },
+      "sourcesToReview": [],
+      "readiness": {
+        "science": "pending",
+        "illustration": "pending",
+        "animation": "pending",
+        "timeline": "pending"
+      },
+      "publish": false,
+      "interaction": {
+        "showPlaybackButton": false,
+        "onCloseCandidate": "none",
+        "eligibleDecadeCandidate": null,
+        "approved": false,
+        "oncePerSession": true,
+        "requiresExplicitClose": true,
+        "changesTimelinePresence": false,
+        "fallback": "normal_close",
+        "archiveMarkerClickable": true
+      },
+      "timeline": {
+        "defaultState": "unknown",
+        "approvedStates": {},
+        "derivePresenceFromEvents": false
+      }
+    },
+    {
+      "id": "species_08",
+      "nameHe": "חיפושית שושנת המים",
+      "scientificName": "Galerucella nymphaeae",
+      "habitat": "floating_plants",
+      "statusCandidate": "presumed_local_loss",
+      "popupDraftHe": "חיפושית הקשורה לצמחיית מים.",
+      "dimensions": {
+        "bodyLengthCmDraft": "0.4–0.8",
+        "wingspanCmDraft": null,
+        "verification": "pending",
+        "note": "General species estimates or specimen measurements; not necessarily Hula population. Unio: specimen lengths; buffalo: nonlocal estimate."
+      },
+      "events": [],
+      "visual": {
+        "animation": "beetle_crawl",
+        "zoom": "macro",
+        "scaleMode": "world_space"
+      },
+      "sourcesToReview": [],
+      "readiness": {
+        "science": "pending",
+        "illustration": "pending",
+        "animation": "pending",
+        "timeline": "pending"
+      },
+      "publish": false,
+      "interaction": {
+        "showPlaybackButton": false,
+        "onCloseCandidate": "none",
+        "eligibleDecadeCandidate": null,
+        "approved": false,
+        "oncePerSession": true,
+        "requiresExplicitClose": true,
+        "changesTimelinePresence": false,
+        "fallback": "normal_close",
+        "archiveMarkerClickable": true
+      },
+      "timeline": {
+        "defaultState": "unknown",
+        "approvedStates": {},
+        "derivePresenceFromEvents": false
+      }
+    },
+    {
+      "id": "species_09",
+      "nameHe": "חיפושית שחיינית",
+      "scientificName": "Hygrotus cleopatrae",
+      "habitat": "bottom",
+      "statusCandidate": "historical",
+      "popupDraftHe": "חיפושית מים שתועדה בחולה ההיסטורית.",
+      "dimensions": {
+        "bodyLengthCmDraft": null,
+        "wingspanCmDraft": null,
+        "verification": "pending",
+        "note": "General species estimates or specimen measurements; not necessarily Hula population. Unio: specimen lengths; buffalo: nonlocal estimate."
+      },
+      "events": [
+        {
+          "year": 1955,
+          "type": "collection",
+          "verification": "pending"
+        }
+      ],
+      "visual": {
+        "animation": "aquatic_beetle",
+        "zoom": "macro",
+        "scaleMode": "world_space"
+      },
+      "sourcesToReview": [
+        "https://verlag.nhm-wien.ac.at/pdfs/103B_353359_Fery.pdf"
+      ],
+      "readiness": {
+        "science": "pending",
+        "illustration": "pending",
+        "animation": "pending",
+        "timeline": "pending"
+      },
+      "publish": false,
+      "interaction": {
+        "showPlaybackButton": false,
+        "onCloseCandidate": "none",
+        "eligibleDecadeCandidate": null,
+        "approved": false,
+        "oncePerSession": true,
+        "requiresExplicitClose": true,
+        "changesTimelinePresence": false,
+        "fallback": "normal_close",
+        "archiveMarkerClickable": true
+      },
+      "timeline": {
+        "defaultState": "unknown",
+        "approvedStates": {},
+        "derivePresenceFromEvents": false
+      }
+    },
+    {
+      "id": "species_10",
+      "nameHe": "חיפושית מים לבנטינית",
+      "scientificName": "Laccobius levantinus",
+      "habitat": "bottom",
+      "statusCandidate": "historical",
+      "popupDraftHe": "חיפושית זעירה שתוארה מדגימה מהחולה.",
+      "dimensions": {
+        "bodyLengthCmDraft": null,
+        "wingspanCmDraft": null,
+        "verification": "pending",
+        "note": "General species estimates or specimen measurements; not necessarily Hula population. Unio: specimen lengths; buffalo: nonlocal estimate."
+      },
+      "events": [
+        {
+          "year": 1939,
+          "type": "description",
+          "verification": "pending"
+        }
+      ],
+      "visual": {
+        "animation": "aquatic_beetle",
+        "zoom": "macro",
+        "scaleMode": "world_space"
+      },
+      "sourcesToReview": [],
+      "readiness": {
+        "science": "pending",
+        "illustration": "pending",
+        "animation": "pending",
+        "timeline": "pending"
+      },
+      "publish": false,
+      "interaction": {
+        "showPlaybackButton": false,
+        "onCloseCandidate": "none",
+        "eligibleDecadeCandidate": null,
+        "approved": false,
+        "oncePerSession": true,
+        "requiresExplicitClose": true,
+        "changesTimelinePresence": false,
+        "fallback": "normal_close",
+        "archiveMarkerClickable": true
+      },
+      "timeline": {
+        "defaultState": "unknown",
+        "approvedStates": {},
+        "derivePresenceFromEvents": false
+      }
+    },
+    {
+      "id": "species_11",
+      "nameHe": "חיפושית מים",
+      "scientificName": "Canthydrus ornatus",
+      "habitat": "bottom",
+      "statusCandidate": "historical",
+      "popupDraftHe": "חיפושית מים מן התיעוד ההיסטורי.",
+      "dimensions": {
+        "bodyLengthCmDraft": null,
+        "wingspanCmDraft": null,
+        "verification": "pending",
+        "note": "General species estimates or specimen measurements; not necessarily Hula population. Unio: specimen lengths; buffalo: nonlocal estimate."
+      },
+      "events": [],
+      "visual": {
+        "animation": "aquatic_beetle",
+        "zoom": "macro",
+        "scaleMode": "world_space"
+      },
+      "sourcesToReview": [],
+      "readiness": {
+        "science": "pending",
+        "illustration": "pending",
+        "animation": "pending",
+        "timeline": "pending"
+      },
+      "publish": false,
+      "interaction": {
+        "showPlaybackButton": false,
+        "onCloseCandidate": "none",
+        "eligibleDecadeCandidate": null,
+        "approved": false,
+        "oncePerSession": true,
+        "requiresExplicitClose": true,
+        "changesTimelinePresence": false,
+        "fallback": "normal_close",
+        "archiveMarkerClickable": true
+      },
+      "timeline": {
+        "defaultState": "unknown",
+        "approvedStates": {},
+        "derivePresenceFromEvents": false
+      }
+    },
+    {
+      "id": "species_12",
+      "nameHe": "צדפת פוטומידה",
+      "scientificName": "Potomida semirugata",
+      "habitat": "bottom",
+      "statusCandidate": "historical",
+      "popupDraftHe": "צדפת מים מתוקים המסננת חלקיקים מהמים.",
+      "dimensions": {
+        "bodyLengthCmDraft": null,
+        "wingspanCmDraft": null,
+        "verification": "pending",
+        "note": "General species estimates or specimen measurements; not necessarily Hula population. Unio: specimen lengths; buffalo: nonlocal estimate."
+      },
+      "events": [],
+      "visual": {
+        "animation": "shell",
+        "zoom": "macro",
+        "scaleMode": "world_space"
+      },
+      "sourcesToReview": [
+        "https://musselpdb.org/"
+      ],
+      "readiness": {
+        "science": "pending",
+        "illustration": "pending",
+        "animation": "pending",
+        "timeline": "pending"
+      },
+      "publish": false,
+      "interaction": {
+        "showPlaybackButton": false,
+        "onCloseCandidate": "none",
+        "eligibleDecadeCandidate": null,
+        "approved": false,
+        "oncePerSession": true,
+        "requiresExplicitClose": true,
+        "changesTimelinePresence": false,
+        "fallback": "normal_close",
+        "archiveMarkerClickable": true
+      },
+      "timeline": {
+        "defaultState": "unknown",
+        "approvedStates": {},
+        "derivePresenceFromEvents": false
+      }
+    },
+    {
+      "id": "species_13",
+      "nameHe": "צדפת אוניו",
+      "scientificName": "Unio terminalis",
+      "habitat": "bottom",
+      "statusCandidate": "historical",
+      "popupDraftHe": "צדפת מים מתוקים החיה בקרקעית.",
+      "dimensions": {
+        "bodyLengthCmDraft": "3.09–4.3",
+        "wingspanCmDraft": null,
+        "verification": "pending",
+        "note": "General species estimates or specimen measurements; not necessarily Hula population. Unio: specimen lengths; buffalo: nonlocal estimate."
+      },
+      "events": [],
+      "visual": {
+        "animation": "shell",
+        "zoom": "macro",
+        "scaleMode": "world_space"
+      },
+      "sourcesToReview": [
+        "https://musselpdb.org/"
+      ],
+      "readiness": {
+        "science": "pending",
+        "illustration": "pending",
+        "animation": "pending",
+        "timeline": "pending"
+      },
+      "publish": false,
+      "interaction": {
+        "showPlaybackButton": false,
+        "onCloseCandidate": "none",
+        "eligibleDecadeCandidate": null,
+        "approved": false,
+        "oncePerSession": true,
+        "requiresExplicitClose": true,
+        "changesTimelinePresence": false,
+        "fallback": "normal_close",
+        "archiveMarkerClickable": true
+      },
+      "timeline": {
+        "defaultState": "unknown",
+        "approvedStates": {},
+        "derivePresenceFromEvents": false
+      }
+    },
+    {
+      "id": "species_14",
+      "nameHe": "ספוג מים מתוקים",
+      "scientificName": "Ephydatia syriaca",
+      "habitat": "bottom",
+      "statusCandidate": "taxonomic_dispute",
+      "popupDraftHe": "ספוג מים מתוקים המחובר למצע שקוע.",
+      "dimensions": {
+        "bodyLengthCmDraft": null,
+        "wingspanCmDraft": null,
+        "verification": "pending",
+        "note": "General species estimates or specimen measurements; not necessarily Hula population. Unio: specimen lengths; buffalo: nonlocal estimate."
+      },
+      "events": [],
+      "visual": {
+        "animation": "static",
+        "zoom": "macro",
+        "scaleMode": "world_space"
+      },
+      "sourcesToReview": [],
+      "readiness": {
+        "science": "pending",
+        "illustration": "pending",
+        "animation": "pending",
+        "timeline": "pending"
+      },
+      "publish": false,
+      "interaction": {
+        "showPlaybackButton": false,
+        "onCloseCandidate": "none",
+        "eligibleDecadeCandidate": null,
+        "approved": false,
+        "oncePerSession": true,
+        "requiresExplicitClose": true,
+        "changesTimelinePresence": false,
+        "fallback": "normal_close",
+        "archiveMarkerClickable": true
+      },
+      "timeline": {
+        "defaultState": "unknown",
+        "approvedStates": {},
+        "derivePresenceFromEvents": false
+      }
+    },
+    {
+      "id": "species_15",
+      "nameHe": "תכשיטית שקופת־כנף",
+      "scientificName": "Calopteryx hyalina",
+      "habitat": "banks",
+      "statusCandidate": "identity_pending",
+      "popupDraftHe": "זהות השפרירית בתיעוד המחודש עדיין בבירור.",
+      "dimensions": {
+        "bodyLengthCmDraft": null,
+        "wingspanCmDraft": null,
+        "verification": "pending",
+        "note": "General species estimates or specimen measurements; not necessarily Hula population. Unio: specimen lengths; buffalo: nonlocal estimate."
+      },
+      "events": [],
+      "visual": {
+        "animation": "dragonfly",
+        "zoom": "habitat",
+        "scaleMode": "world_space"
+      },
+      "sourcesToReview": [],
+      "readiness": {
+        "science": "pending",
+        "illustration": "pending",
+        "animation": "pending",
+        "timeline": "pending"
+      },
+      "publish": false,
+      "interaction": {
+        "showPlaybackButton": false,
+        "onCloseCandidate": "none",
+        "eligibleDecadeCandidate": null,
+        "approved": false,
+        "oncePerSession": true,
+        "requiresExplicitClose": true,
+        "changesTimelinePresence": false,
+        "fallback": "normal_close",
+        "archiveMarkerClickable": true
+      },
+      "timeline": {
+        "defaultState": "unknown",
+        "approvedStates": {},
+        "derivePresenceFromEvents": false
+      }
+    },
+    {
+      "id": "species_16",
+      "nameHe": "עגולשון שחור־גחון",
+      "scientificName": "Latonia nigriventer",
+      "habitat": "reeds",
+      "statusCandidate": "rediscovery",
+      "popupDraftHe": "העגולשון הוכרז כנכחד ב־1996 והתגלה מחדש בשמורת החולה ב־2011.",
+      "dimensions": {
+        "bodyLengthCmDraft": "6.66–12.84",
+        "wingspanCmDraft": null,
+        "verification": "pending",
+        "note": "General species estimates or specimen measurements; not necessarily Hula population. Unio: specimen lengths; buffalo: nonlocal estimate."
+      },
+      "events": [
+        {
+          "year": 1955,
+          "type": "last_record",
+          "verification": "pending"
+        },
+        {
+          "year": 1996,
+          "type": "declared_extinct",
+          "verification": "pending"
+        },
+        {
+          "year": 2011,
+          "type": "rediscovery",
+          "verification": "pending"
+        },
+        {
+          "year": 2013,
+          "type": "research",
+          "verification": "pending"
+        }
+      ],
+      "visual": {
+        "animation": "frog",
+        "zoom": "habitat",
+        "scaleMode": "world_space"
+      },
+      "sourcesToReview": [
+        "https://www.nature.com/articles/ncomms2959"
+      ],
+      "readiness": {
+        "science": "pending",
+        "illustration": "pending",
+        "animation": "pending",
+        "timeline": "pending"
+      },
+      "publish": false,
+      "interaction": {
+        "showPlaybackButton": false,
+        "onCloseCandidate": "rediscovery_reveal",
+        "eligibleDecadeCandidate": 2010,
+        "approved": false,
+        "oncePerSession": true,
+        "requiresExplicitClose": true,
+        "changesTimelinePresence": false,
+        "fallback": "normal_close",
+        "archiveMarkerClickable": true
+      },
+      "timeline": {
+        "defaultState": "unknown",
+        "approvedStates": {},
+        "derivePresenceFromEvents": false
+      }
+    },
+    {
+      "id": "species_17",
+      "nameHe": "חיפושית קנים",
+      "scientificName": "Donacia simplex",
+      "habitat": "reeds",
+      "statusCandidate": "rediscovery",
+      "popupDraftHe": "איסופים מחודשים ובדיקות גנטיות סייעו לזהות מחדש את החיפושית.",
+      "dimensions": {
+        "bodyLengthCmDraft": "0.54–0.94",
+        "wingspanCmDraft": null,
+        "verification": "pending",
+        "note": "General species estimates or specimen measurements; not necessarily Hula population. Unio: specimen lengths; buffalo: nonlocal estimate."
+      },
+      "events": [
+        {
+          "year": 1993,
+          "type": "collection",
+          "verification": "pending"
+        },
+        {
+          "year": 2009,
+          "type": "collection",
+          "verification": "pending"
+        },
+        {
+          "year": 2013,
+          "type": "collection",
+          "verification": "pending"
+        },
+        {
+          "year": 2023,
+          "type": "research",
+          "verification": "pending"
+        }
+      ],
+      "visual": {
+        "animation": "beetle_crawl",
+        "zoom": "macro",
+        "scaleMode": "world_space"
+      },
+      "sourcesToReview": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10483531/"
+      ],
+      "readiness": {
+        "science": "pending",
+        "illustration": "pending",
+        "animation": "pending",
+        "timeline": "pending"
+      },
+      "publish": false,
+      "interaction": {
+        "showPlaybackButton": false,
+        "onCloseCandidate": "rediscovery_reveal",
+        "eligibleDecadeCandidate": null,
+        "approved": false,
+        "oncePerSession": true,
+        "requiresExplicitClose": true,
+        "changesTimelinePresence": false,
+        "fallback": "normal_close",
+        "archiveMarkerClickable": true
+      },
+      "timeline": {
+        "defaultState": "unknown",
+        "approvedStates": {},
+        "derivePresenceFromEvents": false
+      }
+    },
+    {
+      "id": "species_18",
+      "nameHe": "תולעת שטוחה",
+      "scientificName": "Dugesia sicula",
+      "habitat": "bottom",
+      "statusCandidate": "historical",
+      "popupDraftHe": "תולעת מים מתוקים שתועדה בעין תאו.",
+      "dimensions": {
+        "bodyLengthCmDraft": null,
+        "wingspanCmDraft": null,
+        "verification": "pending",
+        "note": "General species estimates or specimen measurements; not necessarily Hula population. Unio: specimen lengths; buffalo: nonlocal estimate."
+      },
+      "events": [
+        {
+          "year": 2010,
+          "type": "collection",
+          "verification": "pending"
+        },
+        {
+          "year": 2015,
+          "type": "research",
+          "verification": "pending"
+        }
+      ],
+      "visual": {
+        "animation": "glide",
+        "zoom": "macro",
+        "scaleMode": "world_space"
+      },
+      "sourcesToReview": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4467178/"
+      ],
+      "readiness": {
+        "science": "pending",
+        "illustration": "pending",
+        "animation": "pending",
+        "timeline": "pending"
+      },
+      "publish": false,
+      "interaction": {
+        "showPlaybackButton": false,
+        "onCloseCandidate": "none",
+        "eligibleDecadeCandidate": null,
+        "approved": false,
+        "oncePerSession": true,
+        "requiresExplicitClose": true,
+        "changesTimelinePresence": false,
+        "fallback": "normal_close",
+        "archiveMarkerClickable": true
+      },
+      "timeline": {
+        "defaultState": "unknown",
+        "approvedStates": {},
+        "derivePresenceFromEvents": false
+      }
+    },
+    {
+      "id": "species_19",
+      "nameHe": "נחשון אפריקאי",
+      "scientificName": "Anhinga rufa",
+      "habitat": "open_water",
+      "statusCandidate": "historical_loss",
+      "popupDraftHe": "עוף מים שצד דגים בצלילה ונוכחותו ההיסטורית בחולה נעלמה.",
+      "dimensions": {
+        "bodyLengthCmDraft": "81–97",
+        "wingspanCmDraft": "115–128",
+        "verification": "pending",
+        "note": "General species estimates or specimen measurements; not necessarily Hula population. Unio: specimen lengths; buffalo: nonlocal estimate."
+      },
+      "events": [
+        {
+          "year": 1957,
+          "type": "last_record",
+          "verification": "pending"
+        }
+      ],
+      "visual": {
+        "animation": "darter",
+        "zoom": "habitat",
+        "scaleMode": "world_space"
+      },
+      "sourcesToReview": [],
+      "readiness": {
+        "science": "pending",
+        "illustration": "pending",
+        "animation": "pending",
+        "timeline": "pending"
+      },
+      "publish": false,
+      "interaction": {
+        "showPlaybackButton": false,
+        "onCloseCandidate": "none",
+        "eligibleDecadeCandidate": null,
+        "approved": false,
+        "oncePerSession": true,
+        "requiresExplicitClose": true,
+        "changesTimelinePresence": false,
+        "fallback": "normal_close",
+        "archiveMarkerClickable": true
+      },
+      "timeline": {
+        "defaultState": "unknown",
+        "approvedStates": {},
+        "derivePresenceFromEvents": false
+      }
+    },
+    {
+      "id": "species_20",
+      "nameHe": "מירומית שחורה",
+      "scientificName": "Chlidonias niger",
+      "habitat": "floating_plants",
+      "statusCandidate": "breeding_loss",
+      "popupDraftHe": "עוף נודד הקשור לבתי גידול לחים ולצמחייה צפה.",
+      "dimensions": {
+        "bodyLengthCmDraft": "22–28",
+        "wingspanCmDraft": "56–65",
+        "verification": "pending",
+        "note": "General species estimates or specimen measurements; not necessarily Hula population. Unio: specimen lengths; buffalo: nonlocal estimate."
+      },
+      "events": [],
+      "visual": {
+        "animation": "tern",
+        "zoom": "habitat",
+        "scaleMode": "world_space"
+      },
+      "sourcesToReview": [],
+      "readiness": {
+        "science": "pending",
+        "illustration": "pending",
+        "animation": "pending",
+        "timeline": "pending"
+      },
+      "publish": false,
+      "interaction": {
+        "showPlaybackButton": false,
+        "onCloseCandidate": "none",
+        "eligibleDecadeCandidate": null,
+        "approved": false,
+        "oncePerSession": true,
+        "requiresExplicitClose": true,
+        "changesTimelinePresence": false,
+        "fallback": "normal_close",
+        "archiveMarkerClickable": true
+      },
+      "timeline": {
+        "defaultState": "unknown",
+        "approvedStates": {},
+        "derivePresenceFromEvents": false
+      }
+    },
+    {
+      "id": "species_21",
+      "nameHe": "עגור אפור",
+      "scientificName": "Grus grus",
+      "habitat": "fields",
+      "statusCandidate": "ecology",
+      "popupDraftHe": "עוף נודד המשתמש בשדות ובמקווי המים למנוחה ולהזנה.",
+      "dimensions": {
+        "bodyLengthCmDraft": "100–130",
+        "wingspanCmDraft": "180–240",
+        "verification": "pending",
+        "note": "General species estimates or specimen measurements; not necessarily Hula population. Unio: specimen lengths; buffalo: nonlocal estimate."
+      },
+      "events": [],
+      "visual": {
+        "animation": "crane",
+        "zoom": "habitat",
+        "scaleMode": "world_space"
+      },
+      "sourcesToReview": [],
+      "readiness": {
+        "science": "pending",
+        "illustration": "pending",
+        "animation": "pending",
+        "timeline": "pending"
+      },
+      "publish": false,
+      "interaction": {
+        "showPlaybackButton": false,
+        "onCloseCandidate": "none",
+        "eligibleDecadeCandidate": null,
+        "approved": false,
+        "oncePerSession": true,
+        "requiresExplicitClose": true,
+        "changesTimelinePresence": false,
+        "fallback": "normal_close",
+        "archiveMarkerClickable": true
+      },
+      "timeline": {
+        "defaultState": "unknown",
+        "approvedStates": {},
+        "derivePresenceFromEvents": false
+      }
+    },
+    {
+      "id": "species_22",
+      "nameHe": "לוטרה",
+      "scientificName": "Lutra lutra",
+      "habitat": "banks",
+      "statusCandidate": "ecology",
+      "popupDraftHe": "טורפת התלויה במקווי מים ובצמחיית גדות.",
+      "dimensions": {
+        "bodyLengthCmDraft": "55–85",
+        "wingspanCmDraft": null,
+        "verification": "pending",
+        "note": "General species estimates or specimen measurements; not necessarily Hula population. Unio: specimen lengths; buffalo: nonlocal estimate."
+      },
+      "events": [],
+      "visual": {
+        "animation": "otter",
+        "zoom": "habitat",
+        "scaleMode": "world_space"
+      },
+      "sourcesToReview": [],
+      "readiness": {
+        "science": "pending",
+        "illustration": "pending",
+        "animation": "pending",
+        "timeline": "pending"
+      },
+      "publish": false,
+      "interaction": {
+        "showPlaybackButton": false,
+        "onCloseCandidate": "none",
+        "eligibleDecadeCandidate": null,
+        "approved": false,
+        "oncePerSession": true,
+        "requiresExplicitClose": true,
+        "changesTimelinePresence": false,
+        "fallback": "normal_close",
+        "archiveMarkerClickable": true
+      },
+      "timeline": {
+        "defaultState": "unknown",
+        "approvedStates": {},
+        "derivePresenceFromEvents": false
+      }
+    },
+    {
+      "id": "species_23",
+      "nameHe": "חתול ביצות",
+      "scientificName": "Felis chaus",
+      "habitat": "reeds",
+      "statusCandidate": "ecology",
+      "popupDraftHe": "טורף המשתמש בסבך צמחייה כמסתור וכאזור ציד.",
+      "dimensions": {
+        "bodyLengthCmDraft": "58–76",
+        "wingspanCmDraft": null,
+        "verification": "pending",
+        "note": "General species estimates or specimen measurements; not necessarily Hula population. Unio: specimen lengths; buffalo: nonlocal estimate."
+      },
+      "events": [],
+      "visual": {
+        "animation": "mammal_walk",
+        "zoom": "habitat",
+        "scaleMode": "world_space"
+      },
+      "sourcesToReview": [],
+      "readiness": {
+        "science": "pending",
+        "illustration": "pending",
+        "animation": "pending",
+        "timeline": "pending"
+      },
+      "publish": false,
+      "interaction": {
+        "showPlaybackButton": false,
+        "onCloseCandidate": "none",
+        "eligibleDecadeCandidate": null,
+        "approved": false,
+        "oncePerSession": true,
+        "requiresExplicitClose": true,
+        "changesTimelinePresence": false,
+        "fallback": "normal_close",
+        "archiveMarkerClickable": true
+      },
+      "timeline": {
+        "defaultState": "unknown",
+        "approvedStates": {},
+        "derivePresenceFromEvents": false
+      }
+    },
+    {
+      "id": "species_24",
+      "nameHe": "חזיר בר",
+      "scientificName": "Sus scrofa",
+      "habitat": "banks",
+      "statusCandidate": "ecology",
+      "popupDraftHe": "אוכל־כול המחפש מזון בסבך ובשטחים פתוחים.",
+      "dimensions": {
+        "bodyLengthCmDraft": "130–150",
+        "wingspanCmDraft": null,
+        "verification": "pending",
+        "note": "General species estimates or specimen measurements; not necessarily Hula population. Unio: specimen lengths; buffalo: nonlocal estimate."
+      },
+      "events": [],
+      "visual": {
+        "animation": "rooting",
+        "zoom": "habitat",
+        "scaleMode": "world_space"
+      },
+      "sourcesToReview": [],
+      "readiness": {
+        "science": "pending",
+        "illustration": "pending",
+        "animation": "pending",
+        "timeline": "pending"
+      },
+      "publish": false,
+      "interaction": {
+        "showPlaybackButton": false,
+        "onCloseCandidate": "none",
+        "eligibleDecadeCandidate": null,
+        "approved": false,
+        "oncePerSession": true,
+        "requiresExplicitClose": true,
+        "changesTimelinePresence": false,
+        "fallback": "normal_close",
+        "archiveMarkerClickable": true
+      },
+      "timeline": {
+        "defaultState": "unknown",
+        "approvedStates": {},
+        "derivePresenceFromEvents": false
+      }
+    },
+    {
+      "id": "species_25",
+      "nameHe": "תאו מים (ג׳מוס)",
+      "scientificName": "Bubalus bubalis",
+      "habitat": "banks",
+      "statusCandidate": "ecology",
+      "popupDraftHe": "רעיית ג׳מוסים משמשת לניהול הצמחייה בשמורה.",
+      "dimensions": {
+        "bodyLengthCmDraft": "240–300",
+        "wingspanCmDraft": null,
+        "verification": "pending",
+        "note": "General species estimates or specimen measurements; not necessarily Hula population. Unio: specimen lengths; buffalo: nonlocal estimate."
+      },
+      "events": [
+        {
+          "year": 1948,
+          "type": "historical_departure",
+          "verification": "pending"
+        }
+      ],
+      "visual": {
+        "animation": "grazing",
+        "zoom": "habitat",
+        "scaleMode": "world_space"
+      },
+      "sourcesToReview": [],
+      "readiness": {
+        "science": "pending",
+        "illustration": "pending",
+        "animation": "pending",
+        "timeline": "pending"
+      },
+      "publish": false,
+      "interaction": {
+        "showPlaybackButton": false,
+        "onCloseCandidate": "none",
+        "eligibleDecadeCandidate": null,
+        "approved": false,
+        "oncePerSession": true,
+        "requiresExplicitClose": true,
+        "changesTimelinePresence": false,
+        "fallback": "normal_close",
+        "archiveMarkerClickable": true
+      },
+      "timeline": {
+        "defaultState": "unknown",
+        "approvedStates": {},
+        "derivePresenceFromEvents": false
+      }
+    },
+    {
+      "id": "species_26",
+      "nameHe": "שקנאי מצוי",
+      "scientificName": "Pelecanus onocrotalus",
+      "habitat": "open_water",
+      "statusCandidate": "ecology",
+      "popupDraftHe": "עוף נודד הניזון מדגים ונעזר במקווי מים למנוחה.",
+      "dimensions": {
+        "bodyLengthCmDraft": "140–180",
+        "wingspanCmDraft": "270–360",
+        "verification": "pending",
+        "note": "General species estimates or specimen measurements; not necessarily Hula population. Unio: specimen lengths; buffalo: nonlocal estimate."
+      },
+      "events": [
+        {
+          "year": 2009,
+          "type": "observation",
+          "verification": "pending"
+        }
+      ],
+      "visual": {
+        "animation": "pelican",
+        "zoom": "habitat",
+        "scaleMode": "world_space"
+      },
+      "sourcesToReview": [],
+      "readiness": {
+        "science": "pending",
+        "illustration": "pending",
+        "animation": "pending",
+        "timeline": "pending"
+      },
+      "publish": false,
+      "interaction": {
+        "showPlaybackButton": false,
+        "onCloseCandidate": "none",
+        "eligibleDecadeCandidate": null,
+        "approved": false,
+        "oncePerSession": true,
+        "requiresExplicitClose": true,
+        "changesTimelinePresence": false,
+        "fallback": "normal_close",
+        "archiveMarkerClickable": true
+      },
+      "timeline": {
+        "defaultState": "unknown",
+        "approvedStates": {},
+        "derivePresenceFromEvents": false
+      }
+    },
+    {
+      "id": "species_27",
+      "nameHe": "אנפה ארגמנית",
+      "scientificName": "Ardea purpurea",
+      "habitat": "reeds",
+      "statusCandidate": "ecology",
+      "popupDraftHe": "עוף מים הצַד במארב בין הקנים.",
+      "dimensions": {
+        "bodyLengthCmDraft": "70–94",
+        "wingspanCmDraft": "120–152",
+        "verification": "pending",
+        "note": "General species estimates or specimen measurements; not necessarily Hula population. Unio: specimen lengths; buffalo: nonlocal estimate."
+      },
+      "events": [
+        {
+          "year": 2009,
+          "type": "observation",
+          "verification": "pending"
+        }
+      ],
+      "visual": {
+        "animation": "heron",
+        "zoom": "habitat",
+        "scaleMode": "world_space"
+      },
+      "sourcesToReview": [],
+      "readiness": {
+        "science": "pending",
+        "illustration": "pending",
+        "animation": "pending",
+        "timeline": "pending"
+      },
+      "publish": false,
+      "interaction": {
+        "showPlaybackButton": false,
+        "onCloseCandidate": "none",
+        "eligibleDecadeCandidate": null,
+        "approved": false,
+        "oncePerSession": true,
+        "requiresExplicitClose": true,
+        "changesTimelinePresence": false,
+        "fallback": "normal_close",
+        "archiveMarkerClickable": true
+      },
+      "timeline": {
+        "defaultState": "unknown",
+        "approvedStates": {},
+        "derivePresenceFromEvents": false
+      }
+    },
+    {
+      "id": "species_28",
+      "nameHe": "לבנית קטנה",
+      "scientificName": "Egretta garzetta",
+      "habitat": "banks",
+      "statusCandidate": "ecology",
+      "popupDraftHe": "עוף המחפש מזון במים רדודים.",
+      "dimensions": {
+        "bodyLengthCmDraft": "56–65",
+        "wingspanCmDraft": "88–106",
+        "verification": "pending",
+        "note": "General species estimates or specimen measurements; not necessarily Hula population. Unio: specimen lengths; buffalo: nonlocal estimate."
+      },
+      "events": [
+        {
+          "year": 2009,
+          "type": "observation",
+          "verification": "pending"
+        }
+      ],
+      "visual": {
+        "animation": "wading",
+        "zoom": "habitat",
+        "scaleMode": "world_space"
+      },
+      "sourcesToReview": [],
+      "readiness": {
+        "science": "pending",
+        "illustration": "pending",
+        "animation": "pending",
+        "timeline": "pending"
+      },
+      "publish": false,
+      "interaction": {
+        "showPlaybackButton": false,
+        "onCloseCandidate": "none",
+        "eligibleDecadeCandidate": null,
+        "approved": false,
+        "oncePerSession": true,
+        "requiresExplicitClose": true,
+        "changesTimelinePresence": false,
+        "fallback": "normal_close",
+        "archiveMarkerClickable": true
+      },
+      "timeline": {
+        "defaultState": "unknown",
+        "approvedStates": {},
+        "derivePresenceFromEvents": false
+      }
+    },
+    {
+      "id": "species_29",
+      "nameHe": "מגלן חום",
+      "scientificName": "Plegadis falcinellus",
+      "habitat": "banks",
+      "statusCandidate": "ecology",
+      "popupDraftHe": "מקור מעוקל מאפשר חיפוש מזון בבוץ.",
+      "dimensions": {
+        "bodyLengthCmDraft": "48–66",
+        "wingspanCmDraft": "80–105",
+        "verification": "pending",
+        "note": "General species estimates or specimen measurements; not necessarily Hula population. Unio: specimen lengths; buffalo: nonlocal estimate."
+      },
+      "events": [
+        {
+          "year": 2009,
+          "type": "observation",
+          "verification": "pending"
+        }
+      ],
+      "visual": {
+        "animation": "probing",
+        "zoom": "habitat",
+        "scaleMode": "world_space"
+      },
+      "sourcesToReview": [],
+      "readiness": {
+        "science": "pending",
+        "illustration": "pending",
+        "animation": "pending",
+        "timeline": "pending"
+      },
+      "publish": false,
+      "interaction": {
+        "showPlaybackButton": false,
+        "onCloseCandidate": "none",
+        "eligibleDecadeCandidate": null,
+        "approved": false,
+        "oncePerSession": true,
+        "requiresExplicitClose": true,
+        "changesTimelinePresence": false,
+        "fallback": "normal_close",
+        "archiveMarkerClickable": true
+      },
+      "timeline": {
+        "defaultState": "unknown",
+        "approvedStates": {},
+        "derivePresenceFromEvents": false
+      }
+    },
+    {
+      "id": "species_30",
+      "nameHe": "עיטם לבן־זנב",
+      "scientificName": "Haliaeetus albicilla",
+      "habitat": "fields",
+      "statusCandidate": "local_extinction_reintroduction",
+      "popupDraftHe": "עוף דורס שאוכלוסייתו המקומית נכחדה ושנעשו ניסיונות להשיבו לטבע.",
+      "dimensions": {
+        "bodyLengthCmDraft": "70–90",
+        "wingspanCmDraft": "200–245",
+        "verification": "pending",
+        "note": "General species estimates or specimen measurements; not necessarily Hula population. Unio: specimen lengths; buffalo: nonlocal estimate."
+      },
+      "events": [
+        {
+          "year": 1957,
+          "type": "local_loss",
+          "verification": "pending"
+        },
+        {
+          "year": 1992,
+          "type": "reintroduction_program",
+          "verification": "pending"
+        },
+        {
+          "year": 2015,
+          "type": "breeding_report",
+          "verification": "pending"
+        },
+        {
+          "year": 2022,
+          "type": "research",
+          "verification": "pending"
+        }
+      ],
+      "visual": {
+        "animation": "soaring",
+        "zoom": "habitat",
+        "scaleMode": "world_space"
+      },
+      "sourcesToReview": [],
+      "readiness": {
+        "science": "pending",
+        "illustration": "pending",
+        "animation": "pending",
+        "timeline": "pending"
+      },
+      "publish": false,
+      "interaction": {
+        "showPlaybackButton": false,
+        "onCloseCandidate": "historical_fate_preview",
+        "eligibleDecadeCandidate": null,
+        "approved": false,
+        "oncePerSession": true,
+        "requiresExplicitClose": true,
+        "changesTimelinePresence": false,
+        "fallback": "normal_close",
+        "archiveMarkerClickable": true
+      },
+      "timeline": {
+        "defaultState": "unknown",
+        "approvedStates": {},
+        "derivePresenceFromEvents": false
+      }
+    }
+  ],
+  "interactionPolicy": {
+    "trigger": "explicit_popup_close_after_open",
+    "cancelOn": [
+      "timeline_change",
+      "navigation",
+      "unmount"
+    ],
+    "preserveCamera": true,
+    "revealDurationMs": 1100,
+    "pauseMs": 350,
+    "historicalPreviewLabelHe": "המחשת גורל המין",
+    "publicRequiresApproval": true,
+    "timelineStateIndependent": true
+  }
+}
